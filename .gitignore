@@ -1,0 +1,11 @@
+### Terraform
+.terraform
+
+### tfsec
+.terragrunt-cache
+
+### Vscode
+.vscode/
+
+### SSH
+*.pem
